@@ -71,11 +71,20 @@ Currently learning Full Stack Development and creating real-world projects.
 
 Professional websites for restaurants and local businesses.
 
-### 🤖 AI Restaurant Assistant
+### 🍽️ AI Restaurant Assistant
+QR menu with AI assistant for allergens and dish recommendations.  
+➡️ [Open project](https://github.com/Viacheslav12387/qr-menu-ai-allergens)
 
-QR Menu with AI assistant built with FastAPI and OpenAI API.
+# QR AI Menu & Allergens
 
-➡️ **[View Project](https://github.com/Viacheslav12387/AI-Restaurant-Assistant)**
+Interactive restaurant menu with:
+- allergen detection
+- category filtering
+- search
+- AI-style local assistant
+- multi-language UI
+- PWA support
+- video-based menu cards
 
 ### 📊 Data Dashboard
 
