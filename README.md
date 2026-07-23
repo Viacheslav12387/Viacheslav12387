@@ -148,7 +148,7 @@ West Pomeranian Business School (ZPSB)
 
 💼 **LinkedIn**
 
-www.linkedin.com/in/vycheslav-bryhardyi
+https://www.linkedin.com/in/viacheslav-bryhardyi/
 
 🌐 **Portfolio**
 
