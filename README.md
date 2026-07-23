@@ -73,7 +73,9 @@ Professional websites for restaurants and local businesses.
 
 ### 🤖 AI Restaurant Assistant
 
-QR Menu with AI assistant using OpenAI API.
+QR Menu with AI assistant built with FastAPI and OpenAI API.
+
+➡️ **[View Project](https://github.com/Viacheslav12387/AI-Restaurant-Assistant)**
 
 ### 📊 Data Dashboard
 
