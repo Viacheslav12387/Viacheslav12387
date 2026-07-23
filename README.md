@@ -147,7 +147,7 @@ West Pomeranian Business School (ZPSB)
 
 - 🇺🇦 Ukrainian — Native
 - 🇵🇱 Polish — B2
-- 🇬🇧 English — B1 (improving)
+- 🇬🇧 English — B2
 
 ---
 
